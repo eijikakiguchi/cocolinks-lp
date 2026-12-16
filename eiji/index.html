@@ -66,6 +66,7 @@ a{color:inherit}
 .num .v{font-family:var(--serif);font-weight:800;font-size:clamp(26px,3vw,38px);line-height:1.2;color:var(--ink)}
 .num .v small{font-size:.5em;margin-left:2px}
 .num .k{font-size:12.5px;color:var(--mute);line-height:1.7;margin-top:10px;letter-spacing:.06em}
+.num .k span{display:inline-block}
 
 /* ---------- PHILOSOPHY ---------- */
 .philo{padding:120px 0 80px;text-align:center}
@@ -222,6 +223,8 @@ footer .sig{font-family:var(--serif);color:#eee5d6;font-size:18px;letter-spacing
   .num-grid{grid-template-columns:repeat(3,1fr)}
   .num:nth-child(3){border-right:none}
   .num:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .num{padding:30px 4px 28px}
+  .num .k{font-size:11px;letter-spacing:0}
   .two,.two.rev{grid-template-columns:1fr;gap:40px}
   .two.rev > :first-child{order:0}
   .guests,.cases,.work-grid,.tg-grid{grid-template-columns:1fr}
@@ -262,12 +265,12 @@ footer .sig{font-family:var(--serif);color:#eee5d6;font-size:18px;letter-spacing
 <!-- NUMBERS -->
 <section class="numbers">
   <div class="num-grid">
-    <div class="num rv"><div class="v">30<small>年以上</small></div><div class="k">花王で<br>ものづくり</div></div>
-    <div class="num rv"><div class="v">数百<small>回</small></div><div class="k">オーダーメイドの<br>工場見学案内</div></div>
-    <div class="num rv"><div class="v">300<small>回以上</small></div><div class="k">パンダの姿を<br>届けに通った</div></div>
-    <div class="num rv"><div class="v">1,300<small>万回</small></div><div class="k">いちばん見られた<br>パンダ動画</div></div>
-    <div class="num rv"><div class="v">10<small>万人以上</small></div><div class="k">YouTube・TikTok・<br>インスタのフォロワー</div></div>
-    <div class="num rv"><div class="v">約100<small>人</small></div><div class="k">社内でAIの事例を<br>伝える月例の会</div></div>
+    <div class="num rv"><div class="v">30<small>年以上</small></div><div class="k"><span>花王で</span><br><span>ものづくり</span></div></div>
+    <div class="num rv"><div class="v">数百<small>回</small></div><div class="k"><span>オーダーメイドの</span><br><span>工場見学案内</span></div></div>
+    <div class="num rv"><div class="v">300<small>回以上</small></div><div class="k"><span>パンダの姿を</span><br><span>届けに通った</span></div></div>
+    <div class="num rv"><div class="v">1,300<small>万回</small></div><div class="k"><span>いちばん見られた</span><br><span>パンダ動画</span></div></div>
+    <div class="num rv"><div class="v">10<small>万人以上</small></div><div class="k"><span>YouTube・</span><span>TikTok・</span><br><span>インスタの</span><span>フォロワー</span></div></div>
+    <div class="num rv"><div class="v">約100<small>人</small></div><div class="k"><span>社内でAIの事例を</span><br><span>伝える月例の会</span></div></div>
   </div>
 </section>
 
