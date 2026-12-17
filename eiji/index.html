@@ -7,234 +7,202 @@
 <meta name="referrer" content="no-referrer">
 <script>document.documentElement.classList.add("js")</script>
 <title>垣口 英治｜人に喜んでもらえることを、仕事に。</title>
-<meta name="description" content="和歌山生まれ。花王でものづくり30年。見学案内、パンダのYouTube、妻のバルーンショップ、そしてAI。ぜんぶ「喜んでもらいたい」から始まりました。">
+<meta name="description" content="パンダが大好きなのは、妻です。なのに、わたしも300回以上、通いました。会いに来られない人にも、パンダの姿を届けたかったから。">
 <meta property="og:title" content="垣口 英治｜人に喜んでもらえることを、仕事に。">
-<meta property="og:description" content="見学案内、パンダのYouTube、妻のバルーンショップ、そしてAI。ぜんぶ「喜んでもらいたい」から始まりました。">
+<meta property="og:description" content="パンダが大好きなのは、妻です。なのに、わたしも300回以上、通いました。">
 <meta property="og:image" content="https://cocolinks.com/eiji/zip.jpg">
 <meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
+/* 金継ぎの仕上げ（2026-12-17）: 文字は役割ごとに 小14／本文17(スマホ16)／強調1本 に、色は下の名前の中からだけ選ぶ */
 :root{
-  --ink:#16130f; --ink2:#2a251e; --paper:#f6f1e7; --paper2:#efe7d8;
-  --red:#d8342b; --gold:#c9a24a; --pink:#f87ab0; --mute:#6f665a; --line:#d9cfbd;
+  --ink:#16130f; --paper:#f6f1e7; --paper2:#efe7d8; --card:#fff;
+  --red:#d8342b; --gold:#c9a24a; --gold-deep:#8a6a22;
+  --mute:#6f665a; --line:#d9cfbd;
+  --on-dark:#efe7d8; --on-dark-sub:#cfc5b4;
+  --fs-small:14px; --fs-tiny:12px; --fs-body:17px;
+  --fs-em:clamp(22px,2.1vw,26px); --fs-h2:clamp(24px,3vw,36px);
+  --r:6px; --r-tv:18px;
   --serif:"Shippori Mincho B1","Hiragino Mincho ProN",serif;
   --sans:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;
   --latin:"Cormorant Garamond",serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:2;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:var(--fs-body);line-height:2;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+p,h1,h2,h3{word-break:auto-phrase;text-wrap:pretty}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 .narrow{max-width:720px;margin:0 auto}
+p+p{margin-top:1.4em}
+.nw{white-space:nowrap}
 
-/* ---------- HERO ---------- */
-.hero{background:var(--ink);color:#f3ece0;position:relative;overflow:hidden;padding:56px 0 96px}
+/* ---------- 最初の画面 ---------- */
+.hero{background:var(--ink);color:var(--on-dark);position:relative;overflow:hidden;padding:96px 0 104px}
 .hero::before{content:"";position:absolute;inset:0;background:
   radial-gradient(60% 50% at 75% 40%,rgba(216,52,43,.22),transparent 70%),
   radial-gradient(40% 40% at 10% 90%,rgba(201,162,74,.14),transparent 70%);pointer-events:none}
-.topbar{display:flex;justify-content:space-between;align-items:center;font-family:var(--latin);font-size:15px;letter-spacing:.3em;color:#b9ad98;position:relative}
-.topbar b{color:var(--gold);font-weight:500}
-.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;margin-top:56px;position:relative}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.25em;color:var(--gold)}
-.kicker::before{content:"";width:36px;height:1px;background:var(--gold)}
-.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(26px,3.3vw,46px);line-height:1.45;letter-spacing:.06em;margin:22px 0 26px}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;position:relative}
+.dear{font-family:var(--serif);font-size:var(--fs-small);color:var(--gold);letter-spacing:.12em}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(26px,3.3vw,44px);line-height:1.55;letter-spacing:.06em;margin:20px 0 26px}
 .hero h1 .ln{white-space:nowrap}
-.hero h1 em{font-style:normal;color:#fff;background:linear-gradient(transparent 62%,rgba(216,52,43,.75) 62%)}
-.hero .lead{color:#cfc5b4;font-size:16px;line-height:2.1}
-.name{margin-top:36px;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.hero h1 em{font-style:normal;color:var(--card);background:linear-gradient(transparent 62%,rgba(216,52,43,.75) 62%)}
+.hero .lead{color:var(--on-dark-sub);line-height:2.1}
+.gift{display:inline-block;margin-top:22px;font-size:var(--fs-small);color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,162,74,.5);padding-bottom:2px}
+.name{margin-top:34px;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
 .name .jp{font-family:var(--serif);font-size:30px;font-weight:700;letter-spacing:.2em}
-.name .en{font-family:var(--latin);font-style:italic;font-size:20px;color:var(--gold);letter-spacing:.12em}
+.name .kana{font-size:var(--fs-small);color:var(--gold);letter-spacing:.2em}
 .tv{position:relative;transform:rotate(1.6deg)}
-.tv-frame{background:#0b0a08;padding:14px;border-radius:18px;box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06),0 0 120px rgba(216,52,43,.25)}
-.tv-frame img{border-radius:8px;width:100%}
-.onair{position:absolute;top:-18px;left:-14px;background:var(--red);color:#fff;font-family:var(--latin);font-weight:500;letter-spacing:.3em;font-size:15px;padding:6px 16px 6px 34px;border-radius:4px;box-shadow:0 8px 20px rgba(216,52,43,.45);transform:rotate(-4deg)}
-.onair::before{content:"";position:absolute;left:14px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#fff;animation:blink 1.4s infinite}
+.tv-frame{background:var(--ink);padding:14px;border-radius:var(--r-tv);box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 120px rgba(216,52,43,.25)}
+.tv-frame img{border-radius:var(--r);width:100%}
+.onair{position:absolute;top:-18px;left:-14px;background:var(--red);color:var(--card);font-family:var(--latin);font-weight:500;letter-spacing:.3em;font-size:var(--fs-small);padding:6px 16px 6px 34px;border-radius:var(--r);box-shadow:0 8px 20px rgba(216,52,43,.45);transform:rotate(-4deg)}
+.onair::before{content:"";position:absolute;left:14px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--card);animation:blink 1.4s infinite}
 @keyframes blink{50%{opacity:.2}}
-.tv-cap{margin-top:22px;transform:rotate(-1.6deg);font-size:14px;color:#cfc5b4;line-height:1.9;padding-left:16px;border-left:2px solid var(--red)}
-.tv-cap strong{color:#fff;font-size:16px}
-.scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-family:var(--latin);letter-spacing:.35em;font-size:12px;color:#8d8372}
+.tv-cap{margin-top:22px;transform:rotate(-1.6deg);font-size:var(--fs-small);color:var(--on-dark-sub);line-height:1.9;padding-left:16px;border-left:2px solid var(--red)}
+.progs{list-style:none;display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.progs li{border:1px solid rgba(201,162,74,.45);color:var(--on-dark);font-family:var(--serif);font-size:var(--fs-small);padding:3px 14px;border-radius:999px;letter-spacing:.06em}
+.progs li span{font-family:var(--sans);color:var(--gold);margin-right:6px}
 
-/* ---------- NUMBERS ---------- */
-.numbers{background:var(--paper2);border-bottom:1px solid var(--line)}
-.num-grid{display:grid;grid-template-columns:repeat(6,1fr)}
-.num{padding:38px 10px 34px;text-align:center;border-right:1px solid var(--line)}
-.num:last-child{border-right:none}
-.num .v{font-family:var(--serif);font-weight:800;font-size:clamp(26px,3vw,38px);line-height:1.2;color:var(--ink)}
-.num .v small{font-size:.5em;margin-left:2px}
-.num .k{font-size:12.5px;color:var(--mute);line-height:1.7;margin-top:10px;letter-spacing:.06em}
-.num .k span{display:inline-block}
-
-/* ---------- PHILOSOPHY ---------- */
-.philo{padding:120px 0 80px;text-align:center}
-.philo .en{font-family:var(--latin);font-style:italic;color:var(--gold);font-size:22px;letter-spacing:.12em}
-.philo h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,40px);line-height:1.8;font-weight:700;margin:18px 0 28px}
-.philo p{color:#3d362c}
-
-/* ---------- CHAPTERS ---------- */
-.chapter{padding:96px 0;position:relative}
-.chapter.dark{background:var(--ink);color:#eee5d6}
-.chapter.dark p{color:#cfc5b4}
-.ch-head{display:flex;align-items:flex-end;gap:22px;margin-bottom:44px}
-.ch-no{font-family:var(--latin);font-size:96px;line-height:.8;color:var(--gold);font-weight:500}
-.ch-head .lab{font-size:12.5px;letter-spacing:.3em;color:var(--mute)}
-.chapter.dark .ch-head .lab{color:#9a8f7c}
-.ch-head h2{font-family:var(--serif);font-size:clamp(24px,3vw,36px);line-height:1.5;font-weight:700;margin-top:6px}
+/* ---------- 章 ---------- */
+.chapter{padding:110px 0;position:relative}
+.chapter.dark{background:var(--ink);color:var(--on-dark)}
+.chapter.dark p{color:var(--on-dark-sub)}
+.chapter.tint{background:var(--paper2)}
+.ch-head{display:flex;align-items:flex-end;gap:22px;margin-bottom:48px}
+.ch-no{font-family:var(--latin);font-size:96px;line-height:.8;color:var(--gold-deep);font-weight:500}
+.chapter.dark .ch-no{color:var(--gold)}
+.ch-head h2{font-family:var(--serif);font-size:var(--fs-h2);line-height:1.5;font-weight:700}
 .two{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
 .two.rev{grid-template-columns:.95fr 1.05fr}
 .two.rev > :first-child{order:2}
-.body p+p{margin-top:1.4em}
-.photo{position:relative}
-.photo img{border-radius:4px;box-shadow:0 24px 50px rgba(22,19,15,.18)}
-.photo figcaption{font-size:12.5px;color:var(--mute);margin-top:12px;line-height:1.7}
-.chapter.dark .photo figcaption{color:#9a8f7c}
-.stack{position:relative;padding-bottom:70px}
-.stack .b{position:absolute;right:-14px;bottom:0;width:52%;border:8px solid var(--paper)}
+.intro{font-family:var(--serif);line-height:2;color:var(--ink)}
+.chapter.dark .intro{color:var(--on-dark) !important}
 
-/* big quote */
-.quote{margin:52px 0 8px;padding:44px 40px;background:#fff;border-radius:6px;position:relative;box-shadow:0 20px 50px rgba(22,19,15,.08)}
+/* 01 */
+.quote{padding:44px 40px;background:var(--card);border-radius:var(--r);position:relative;box-shadow:0 20px 50px rgba(22,19,15,.08);margin-top:30px}
 .quote::before{content:"“";position:absolute;top:-34px;left:22px;font-family:var(--latin);font-size:130px;line-height:1;color:var(--red)}
-.quote p{font-family:var(--serif);font-weight:800;font-size:clamp(21px,2.5vw,32px);line-height:1.6;letter-spacing:.05em}
-.quote .who{display:block;margin-top:14px;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--mute);letter-spacing:.1em}
-.praise{margin-top:34px;border-top:1px solid var(--line);padding-top:26px;font-family:var(--serif);font-size:20px;line-height:1.9}
-.praise span{display:block;font-family:var(--sans);font-size:13px;color:var(--mute);margin-top:6px}
-.origin-tag{display:inline-block;background:var(--red);color:#fff;font-size:12.5px;letter-spacing:.2em;padding:4px 14px;border-radius:2px;margin-bottom:18px}
+.quote p.say{font-family:var(--serif);font-weight:800;font-size:var(--fs-em);line-height:1.6;letter-spacing:.05em}
+.quote .who{display:block;margin-top:12px;font-size:var(--fs-small);color:var(--mute);letter-spacing:.1em}
+.quote p.beats{margin-top:28px;border-top:1px solid var(--line);padding-top:24px;font-family:var(--serif);line-height:2.1}
+.beats .down{color:var(--mute)}
+.after{margin-top:90px}
+.praise{font-family:var(--serif);font-weight:700;font-size:var(--fs-em);line-height:1.8;text-align:center;margin:26px 0 30px}
+.praise small{display:block;font-family:var(--sans);font-weight:400;font-size:var(--fs-tiny);color:var(--mute);margin-top:6px;letter-spacing:.1em}
+.decide{font-family:var(--serif);line-height:2.1;border-left:3px solid var(--red);padding-left:20px}
+.klink{display:flex;gap:18px;align-items:center;margin-top:36px;padding:20px 24px;background:var(--card);border-radius:var(--r);text-decoration:none;box-shadow:0 14px 34px rgba(22,19,15,.07);border-left:4px solid var(--gold);transition:transform .3s}
+.klink:hover{transform:translateY(-3px)}
+.klink .d{font-family:var(--latin);font-size:var(--fs-small);letter-spacing:.2em;color:var(--gold-deep);white-space:nowrap}
+.klink p{font-size:var(--fs-small);line-height:1.8;color:var(--ink)}
+.klink b{display:block;margin-top:4px;color:var(--red)}
 
-/* guests */
-.guests{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.guest{border:1px solid rgba(201,162,74,.4);padding:26px 22px;border-radius:4px}
-.guest .r{font-size:12px;letter-spacing:.2em;color:var(--gold)}
-.guest .n{font-family:var(--serif);font-size:22px;font-weight:700;margin-top:6px;color:#fff}
-.guest .d{font-size:13.5px;line-height:1.8;margin-top:8px;color:#bdb29f}
-
-/* buzz card */
-.buzz{display:block;margin-top:30px;text-decoration:none;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 24px 50px rgba(22,19,15,.15);transition:transform .3s}
+/* 02 */
+.buzz{display:block;text-decoration:none;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);transition:transform .3s}
 .buzz:hover{transform:translateY(-4px)}
 .buzz .th{position:relative}
 .buzz .play{position:absolute;inset:0;display:grid;place-items:center}
 .buzz .play i{width:68px;height:68px;border-radius:50%;background:rgba(216,52,43,.92);display:grid;place-items:center}
-.buzz .play i::after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
-.buzz .cap{padding:18px 22px;font-size:14px;line-height:1.8}
+.buzz .play i::after{content:"";border-left:20px solid var(--card);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.buzz .cap{padding:18px 22px;font-size:var(--fs-small);line-height:1.8;color:var(--ink)}
 .buzz .cap b{font-family:var(--serif);font-size:26px;color:var(--red);margin-right:6px}
-.media{margin-top:26px;display:flex;gap:16px;align-items:center;background:var(--ink);color:#eee5d6;padding:18px 22px;border-radius:6px}
-.media img{width:180px;flex:0 0 180px;border-radius:4px}
-.media p{font-size:14px;line-height:1.8;color:#eee5d6 !important}
-.media b{color:#fff}
+.voice{margin:34px 0;padding:30px 30px 26px;border:1px solid rgba(201,162,74,.45);border-radius:var(--r);position:relative}
+.voice::before{content:"“";position:absolute;top:-30px;left:18px;font-family:var(--latin);font-size:96px;line-height:1;color:var(--gold)}
+.voice p{font-family:var(--serif);font-size:var(--fs-em);line-height:1.8;color:var(--on-dark) !important}
+.voice p+p{margin-top:.2em}
+.voice > span{display:block;margin-top:12px;font-size:var(--fs-small);color:var(--on-dark-sub);letter-spacing:.1em}
 
-/* media */
-.mediasec{padding:96px 0 40px}
-.mediasec figure img{border-radius:8px;box-shadow:0 30px 60px rgba(22,19,15,.18);margin:0 auto}
-.progs{list-style:none;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:30px}
-.progs li{background:var(--ink);color:#fff;font-family:var(--serif);font-weight:700;font-size:18px;padding:10px 22px;border-radius:999px;letter-spacing:.08em}
-.progs li span{font-family:var(--sans);font-weight:400;font-size:12px;color:var(--gold);margin-right:10px;letter-spacing:.1em}
-.mnote{text-align:center;margin-top:26px;font-size:15px;color:#4a4238;line-height:2}
-@media (max-width:860px){.mnote br{display:none}.mnote{text-align:left}}
-
-/* duo (ch4) */
+/* 03 */
 .duo{position:relative;padding-bottom:40px}
-.duo .main img{border-radius:6px;box-shadow:0 30px 60px rgba(22,19,15,.22);width:82%}
-.duo .sub{position:absolute;right:0;bottom:110px;width:46%;background:#fff;padding:10px 10px 14px;box-shadow:0 20px 40px rgba(22,19,15,.2);transform:rotate(3deg)}
+.duo .main img{border-radius:var(--r);box-shadow:0 30px 60px rgba(22,19,15,.22);width:82%}
+.duo .sub{position:absolute;right:0;bottom:110px;width:46%;background:var(--card);padding:10px;box-shadow:0 20px 40px rgba(22,19,15,.2);transform:rotate(3deg)}
 .duo .sub img{width:100%}
-.duo .sub figcaption{font-family:var(--latin);letter-spacing:.35em;font-size:13px;color:var(--mute);text-align:center;margin-top:8px}
-.duo-cap{font-size:13px;color:var(--mute);line-height:1.8;margin-top:20px}
-@media (max-width:860px){.duo .sub{bottom:90px;width:48%}}
+.duo-cap{font-size:var(--fs-small);color:var(--mute);line-height:1.8;margin-top:20px}
 
-/* lp works */
-.lpworks{padding:100px 0 110px;background:var(--ink);color:#eee5d6}
-.lpworks .sec-title h2{color:#fff}
-.lpw-lead{margin-top:16px;color:#cfc5b4;font-size:15px}
-.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:10px}
-.ph{text-decoration:none;color:#eee5d6;display:block;transition:transform .35s}
-.ph:hover{transform:translateY(-6px)}
-.ph .scr{background:#0b0a08;padding:9px;border-radius:30px;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 1px rgba(201,162,74,.35);aspect-ratio:9/16;overflow:hidden}
-.ph .scr img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:22px}
-.ph small{display:block;margin-top:20px;font-size:12px;letter-spacing:.2em;color:var(--gold)}
-.ph h3{font-family:var(--serif);font-size:20px;color:#fff;margin-top:2px}
-.ph p{font-size:13.5px;line-height:1.8;color:#bdb29f;margin-top:4px}
-.lpw-more{text-align:center;margin-top:46px}
-.lpw-more a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,162,74,.5);padding-bottom:3px;letter-spacing:.1em}
-@media (max-width:860px){.phones{grid-template-columns:repeat(2,1fr);gap:18px}.lpw-lead br{display:none}}
+/* 04 */
+.punch{margin-top:34px;text-align:center}
+.punch p{font-family:var(--serif);color:var(--mute)}
+.punch .big .to{font-size:var(--fs-body);font-weight:500;color:var(--mute);margin-left:.3em}
+.punch .big{font-family:var(--serif);font-weight:800;font-size:var(--fs-em);color:var(--ink);margin-top:6px}
 
-/* AI cases */
-.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
-.case{background:#fff;border-radius:6px;padding:30px 26px;box-shadow:0 16px 40px rgba(22,19,15,.07);border-top:4px solid var(--gold)}
-.case .tag{font-size:12px;letter-spacing:.2em;color:var(--mute)}
-.case h3{font-family:var(--serif);font-size:20px;line-height:1.6;margin:8px 0 12px}
-.case p{font-size:14.5px;line-height:1.95;color:#3d362c}
-.case .res{margin-top:14px;font-weight:700;color:var(--red);font-size:14.5px;line-height:1.7}
+/* 歌 */
+.michi{padding:110px 0;background:var(--ink);color:var(--on-dark);text-align:center;position:relative;overflow:hidden}
+.michi::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 50% 0%,rgba(201,162,74,.22),transparent 70%)}
+.michi .inner{position:relative}
+.michi h2{font-family:var(--serif);font-size:var(--fs-h2);line-height:1.7;margin:10px 0 26px}
+.michi p{color:var(--on-dark-sub)}
+.michi small{display:block;margin-top:.6em;font-size:var(--fs-small);color:var(--on-dark-sub)}
+.video{margin:44px auto 0;max-width:360px;aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:var(--ink);box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(201,162,74,.35)}
+.video iframe{width:100%;height:100%;border:0}
+.video .wait{height:100%;display:grid;place-items:center;font-size:var(--fs-small);color:var(--on-dark-sub)}
 
-/* works */
-.works{padding:100px 0;background:var(--paper2)}
-.sec-title{text-align:center;margin-bottom:46px}
-.sec-title .en{font-family:var(--latin);font-style:italic;color:var(--gold);font-size:20px;letter-spacing:.15em}
-.sec-title h2{font-family:var(--serif);font-size:clamp(24px,3vw,34px);margin-top:6px}
+/* 締め */
+.closing{padding:120px 0 110px}
+.closing h2{font-family:var(--serif);font-size:var(--fs-h2);text-align:center;margin-bottom:40px}
+.value{font-family:var(--serif);font-weight:700;font-size:var(--fs-em);line-height:1.9;text-align:center;margin:34px 0}
+.offer{background:var(--card);border-radius:var(--r);padding:30px 32px;box-shadow:0 14px 34px rgba(22,19,15,.06);margin-top:34px}
+.last{text-align:center;margin-top:70px}
+.last p{font-family:var(--serif);font-size:var(--fs-em);line-height:1.9;font-weight:700}
+.last p+p{margin-top:.4em;color:var(--red)}
+
+/* 置き場 */
+.stash{padding:90px 0 100px;background:var(--paper2)}
+.sec-title{text-align:center;margin-bottom:40px}
+.sec-title h2{font-family:var(--serif);font-size:var(--fs-em);font-weight:700}
+.sec-title p{font-size:var(--fs-small);color:var(--mute);margin-top:6px}
 .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.work{display:flex;flex-direction:column;text-decoration:none;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 14px 34px rgba(22,19,15,.08);transition:transform .3s,box-shadow .3s}
+.work{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:0 14px 34px rgba(22,19,15,.08);transition:transform .3s,box-shadow .3s}
 .work:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(22,19,15,.14)}
 .work .img{aspect-ratio:16/10;overflow:hidden;background:var(--ink)}
 .work .img img{width:100%;height:100%;object-fit:cover}
+.work .img.top img{object-position:top}
 .work .t{padding:18px 20px 22px}
-.work .t small{font-size:11.5px;letter-spacing:.2em;color:var(--mute)}
+.work .t small{font-size:var(--fs-tiny);letter-spacing:.15em;color:var(--mute)}
 .work .t h3{font-family:var(--serif);font-size:19px;margin:4px 0 6px}
-.work .t p{font-size:13.5px;line-height:1.8;color:#5a5246}
-.work .t .go{display:inline-block;margin-top:10px;font-size:13px;color:var(--red);font-weight:700}
+.work .t p{font-size:var(--fs-small);line-height:1.8;color:var(--mute)}
+.work .t .go{display:inline-block;margin-top:10px;font-size:var(--fs-small);color:var(--red);font-weight:700}
+.more{text-align:center;margin-top:34px;font-size:var(--fs-small);color:var(--mute)}
+.more a{display:inline-block;white-space:nowrap;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);margin:0 10px}
 
-/* michiterasu */
-.michi{padding:110px 0;border-top:1px solid rgba(201,162,74,.25);background:var(--ink);color:#eee5d6;text-align:center;position:relative;overflow:hidden}
-.michi::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 50% 0%,rgba(201,162,74,.22),transparent 70%)}
-.michi .inner{position:relative}
-.michi h2{font-family:var(--serif);font-size:clamp(24px,3vw,36px);line-height:1.7;margin:10px 0 18px}
-.michi p{color:#cfc5b4}
-.video{margin:44px auto 0;max-width:360px;aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:#000;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(201,162,74,.35)}
-.video iframe{width:100%;height:100%;border:0}
-.video .wait{height:100%;display:grid;place-items:center;font-family:var(--serif);font-size:18px;color:#9a8f7c}
+/* 署名 */
+.sign{padding:100px 0;background:var(--paper)}
+.sign-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.sign figure img{border-radius:var(--r);box-shadow:0 24px 50px rgba(22,19,15,.18)}
+.sign figcaption{font-size:var(--fs-small);color:var(--mute);margin-top:12px}
+.sign .nm{font-family:var(--serif);font-size:30px;font-weight:700;letter-spacing:.2em}
+.sign .nm small{font-family:var(--sans);font-size:var(--fs-small);font-weight:400;color:var(--mute);letter-spacing:.1em;margin-left:12px;white-space:nowrap}
+.sign .what{font-family:var(--serif);line-height:2;margin-top:16px}
+.sign .fine{font-size:var(--fs-small);color:var(--mute);line-height:1.9;margin-top:16px}
 
-/* together */
-.together{padding:120px 0 100px}
-.tg-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:44px}
-.tg{display:flex;gap:20px;background:#fff;padding:28px 26px;border-radius:6px;box-shadow:0 14px 34px rgba(22,19,15,.06)}
-.tg .ic{flex:0 0 52px;height:52px;border-radius:50%;background:var(--paper2);display:grid;place-items:center;font-family:var(--latin);font-size:24px;color:var(--gold)}
-.tg h3{font-family:var(--serif);font-size:19px;line-height:1.6}
-.tg p{font-size:14.5px;line-height:1.9;color:#4a4238;margin-top:6px}
-.closing{text-align:center;margin-top:80px}
-.closing p.big{font-family:var(--serif);font-size:clamp(22px,2.8vw,30px);line-height:1.9;font-weight:700}
-.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
-.btn{display:inline-block;text-decoration:none;padding:16px 34px;border-radius:999px;font-weight:700;letter-spacing:.1em;font-size:15px}
-.btn.main{background:var(--ink);color:#fff}
-.btn.sub{border:1px solid var(--ink)}
+footer{background:var(--ink);color:var(--on-dark-sub);text-align:center;padding:34px 0;font-size:var(--fs-small);letter-spacing:.15em}
 
-footer{background:var(--ink);color:#8d8372;text-align:center;padding:40px 0;font-size:12.5px;letter-spacing:.15em}
-footer .sig{font-family:var(--serif);color:#eee5d6;font-size:18px;letter-spacing:.25em;margin-bottom:8px}
-
-/* reveal */
+/* ふわっと出す */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
 .js .rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.onair::before{animation:none}}
 
-/* ---------- MOBILE ---------- */
+/* ---------- スマホ ---------- */
 @media (max-width:860px){
-  body{font-size:16px}
-  .hero{padding:36px 0 84px}
-  .hero-grid{grid-template-columns:1fr;gap:56px;margin-top:40px}
+  :root{--fs-body:16px}
+  .hero{padding:56px 0 84px}
+  .hero-grid{grid-template-columns:1fr;gap:56px}
   .hero-grid .tv{order:-1}
-  .num-grid{grid-template-columns:repeat(3,1fr)}
-  .num:nth-child(3){border-right:none}
-  .num:nth-child(-n+3){border-bottom:1px solid var(--line)}
-  .num{padding:30px 4px 28px}
-  .num .k{font-size:11px;letter-spacing:0}
-  .two,.two.rev{grid-template-columns:1fr;gap:40px}
+  .two,.two.rev,.sign-grid{grid-template-columns:1fr;gap:40px}
   .two.rev > :first-child{order:0}
-  .guests,.cases,.work-grid,.tg-grid{grid-template-columns:1fr}
+  .work-grid{grid-template-columns:1fr}
   .ch-no{font-size:72px}
-  .chapter{padding:76px 0}
+  .chapter{padding:80px 0}
   .quote{padding:38px 24px}
-  .media{flex-direction:column;align-items:flex-start}
-  .media img{width:100%}
-  .philo{padding:90px 0 50px}
+  .after{margin-top:60px}
+  .duo .sub{bottom:90px;width:48%}
   .lead br,.tv-cap br{display:none}
+  .michi p{text-align:left}
+  .michi small{text-align:center}
+  .klink{flex-direction:column;align-items:flex-start;gap:6px}
+  .offer{padding:24px 22px}
+  .sign .nm small{display:block;margin:4px 0 0}
+  .more a{margin:6px 10px}
 }
 @media (max-width:480px){.hero h1{font-size:24px}.hero h1 .ln{white-space:normal}}
 </style>
@@ -244,108 +212,91 @@ footer .sig{font-family:var(--serif);color:#eee5d6;font-size:18px;letter-spacing
 <!-- HERO -->
 <header class="hero">
   <div class="wrap">
-    <div class="topbar"><span><b>PROFILE</b> &nbsp;/&nbsp; EIJI KAKIGUCHI</span><span>WAKAYAMA</span></div>
     <div class="hero-grid">
       <div>
-        <span class="kicker">人に喜んでもらうのが、好きな人</span>
-        <h1><span class="ln">人に喜んでもらえること。</span><br><span class="ln"><em>それが仕事になったら</em>、</span><br><span class="ln">なおうれしい。</span></h1>
-        <p class="lead">和歌山生まれ。花王でものづくり30年以上。<br>見学案内、パンダのYouTube、妻のバルーンショップ、そしてAI。<br>ぜんぶ同じ「喜んでもらいたい」から始まりました。</p>
-        <div class="name"><span class="jp">垣口 英治</span><span class="en">Eiji Kakiguchi</span></div>
+        <p class="dear">まさみさんへ。</p>
+        <h1><span class="ln">パンダが大好きなのは、妻です。</span><br><span class="ln">なのに、わたしも</span><br><span class="ln"><em>300回以上、通いました。</em></span></h1>
+        <p class="lead">会いに来られない人にも、パンダの姿を届けたかったからです。<br>和歌山で、洗剤をつくって30年以上。垣口 英治です。</p>
+        <a class="gift" href="#michiterasu">おしまいのほうに、「結びの会」への小さな贈りものがあります。</a>
+        <div class="name"><span class="jp">垣口 英治</span><span class="kana">かきぐち えいじ</span></div>
       </div>
       <figure class="tv">
         <span class="onair">ON AIR</span>
-        <div class="tv-frame"><img src="zip.jpg" alt="日本テレビ『ZIP!』でパンダの姿を届けてきた夫婦として紹介された場面" width="967" height="550"></div>
-        <figcaption class="tv-cap"><strong>日本テレビ『ZIP!』で紹介されました。</strong><br>和歌山のパンダが中国へ帰ることになったとき、アドベンチャーワールドに<br>300回以上通ってパンダの姿を届けてきた夫婦として、妻と出演しました。</figcaption>
+        <div class="tv-frame"><img src="zip.jpg" alt="日本テレビ『ZIP!』で、パンダを届けてきた夫婦として紹介された場面" width="967" height="550"></div>
+        <figcaption class="tv-cap">パンダを届けてきた夫婦として、紹介していただきました。
+          <ul class="progs">
+            <li><span>日本テレビ</span>ZIP!</li>
+            <li><span>テレビ朝日</span>報道ステーション</li>
+            <li><span>NHK</span>サタデーウオッチ9</li>
+          </ul>
+        </figcaption>
       </figure>
     </div>
   </div>
-  <div class="scroll">SCROLL</div>
 </header>
 
-<!-- NUMBERS -->
-<section class="numbers">
-  <div class="num-grid">
-    <div class="num rv"><div class="v">30<small>年以上</small></div><div class="k"><span>花王で</span><br><span>ものづくり</span></div></div>
-    <div class="num rv"><div class="v">数百<small>回</small></div><div class="k"><span>オーダーメイドの</span><br><span>工場見学案内</span></div></div>
-    <div class="num rv"><div class="v">300<small>回以上</small></div><div class="k"><span>パンダの姿を</span><br><span>届けに通った</span></div></div>
-    <div class="num rv"><div class="v">1,300<small>万回</small></div><div class="k"><span>いちばん見られた</span><br><span>パンダ動画</span></div></div>
-    <div class="num rv"><div class="v">10<small>万人以上</small></div><div class="k"><span>YouTube・</span><span>TikTok・</span><br><span>インスタの</span><span>フォロワー</span></div></div>
-    <div class="num rv"><div class="v">約100<small>人</small></div><div class="k"><span>社内でAIの事例を</span><br><span>伝える月例の会</span></div></div>
-  </div>
-</section>
-
-<!-- MEDIA -->
-<section class="mediasec">
-  <div class="wrap">
-    <div class="sec-title rv"><div class="en">Media</div><h2>テレビで、取材していただきました</h2></div>
-    <figure class="rv"><img src="media.jpg" alt="ZIP!・報道ステーション・サタデーウオッチ9で紹介された場面" width="1600" height="900" loading="lazy"></figure>
-    <ul class="progs rv">
-      <li><span>日本テレビ</span>ZIP!</li>
-      <li><span>テレビ朝日</span>報道ステーション</li>
-      <li><span>NHK</span>サタデーウオッチ9</li>
-    </ul>
-    <p class="rv mnote">和歌山のパンダが中国へ帰ることになったとき、パンダの動画を発信してきた夫婦として紹介していただきました。<br>SNSのフォロワーは、YouTube 6.4万人・TikTok 約5万人・インスタ 約5,000人、あわせて10万人をこえています。</p>
-  </div>
-</section>
-
-<!-- PHILOSOPHY -->
-<section class="philo">
-  <div class="wrap narrow rv">
-    <div class="en">My Value</div>
-    <h2>自分がしたことで、<br>だれかが笑顔になる。</h2>
-    <p>それが、わたしのいちばんの喜びです。<br>そしてそれが仕事になったら、なおさらうれしい。<br>ここからは、そう思うようになったいきさつを<br>少しだけ聞いてください。</p>
-  </div>
-</section>
-
-<!-- CH1 GLICO -->
+<!-- 01 GLICO -->
 <section class="chapter">
   <div class="wrap">
-    <div class="ch-head rv"><div class="ch-no">01</div><div><div class="lab">ORIGIN ／ 原点</div><h2>あの日、ポケットに<br>アーモンドグリコ。</h2></div></div>
+    <div class="ch-head rv"><div class="ch-no">01</div><h2>あの朝、アーモンドグリコ。</h2></div>
     <div class="two">
-      <div class="body rv">
-        <span class="origin-tag">ここが原点です</span>
-        <p>和歌山市で生まれ育ち、砂山小学校、西和中学校、和歌山工業高校の機械科を卒業。花王に就職して、洗剤の工場で30年以上、ものづくりに携わってきました。</p>
-        <p>今から5年ほど前のことです。お菓子のグリコさんの幹部の方々が工場見学に来られることになり、上司から「製造の目線で案内してくれへんか」と声がかかりました。「断ってもええで」とも言われました。人前で話すのは得意じゃない。正直、断りかけました。</p>
-        <p>でも、これも何かの縁だと思って引き受けました。悩みながら迎えた当日の朝、出勤の途中にオークワに寄って、アーモンドグリコをひと箱買いました。</p>
+      <div class="rv">
+        <p class="intro">パンダの話は、あとでゆっくり。<br>その前に、ひと箱のお菓子の話をさせてください。</p>
+        <p>自分が何をしたい人間なのか。はっきり分かったのは、8年ほど前のある朝でした。</p>
+        <p>お菓子のグリコさんの幹部の方々が、工場見学に来られることになりました。</p>
+        <p>上司から「製造の目線で案内してくれへんか」と声がかかりました。「断ってもええで」とも言われました。</p>
+        <p>人前で話すのは得意じゃない。正直、断りかけました。でも、これも何かの縁やと思って、引き受けました。</p>
+        <p>悩んだまま、当日の朝になりました。何か、最初にひとつ、つかみがあったら。</p>
+        <p>出勤の途中でオークワに寄って、アーモンドグリコをひと箱、買いました。</p>
       </div>
       <div class="rv">
         <div class="quote">
-          <p><span style="white-space:nowrap">「アーモンドグリコ</span><br><span style="white-space:nowrap">ファンの、垣口です。」</span></p>
-          <span class="who">── 見学のいちばん最初に、箱を手にしてひとこと</span>
-          <div class="praise">その瞬間、場がぱっと明るくなりました。<br>後日いただいた言葉は、<br>「こんなにホスピタリティあふれる見学案内は、初めてです」。<span>グリコさんからいただいた、忘れられない言葉</span></div>
+          <p class="say"><span style="white-space:nowrap">「アーモンドグリコ</span><br><span style="white-space:nowrap">ファンの、垣口です。」</span></p>
+          <span class="who">── 見学のいちばん最初に、箱を見せて</span>
+          <p class="beats">場が、ぱっと明るくなりました。<br>つかみは、完璧でした。<br><span class="down">そのあとの案内は、たじたじでした。</span></p>
         </div>
-        <p style="margin-top:28px">そのあとの案内はたじたじでしたが、あのお言葉をいただいて、決めました。自分がすることで、人に喜んでもらおう。見学に来た人が「花王ファン」になって帰っていく、そんな仕事をしようと。</p>
       </div>
     </div>
+
+    <div class="narrow after rv">
+      <p>ところが後日、思いがけないお言葉をいただきました。</p>
+      <p class="praise"><span class="nw">「こんなに</span><span class="nw">ホスピタリティあふれる</span><br><span class="nw">見学案内は、初めてです」</span><small>グリコさんからいただいた言葉</small></p>
+      <p class="decide">自分がしたことで、だれかが喜んでくれる。それを、仕事にしていこう。<br>見学に来た人が「花王ファン」になって帰っていく。そんな案内をしようと決めました。</p>
+      <p style="margin-top:2em">それから、製造の仕事のかたわら、何百回と見学の案内をしてきました。</p>
+      <p>上場企業の役員や経営者の方々。プロゴルファーの山下美夢有さん。ニュースキャスターの小谷真生子さん。</p>
+      <p>どなたのときも、することは同じです。来られる方のことを調べて、その人のための案内を考える。</p>
+      <p>いまでは、見学があるたびに声をかけてもらえるようになりました。</p>
+      <a class="klink" href="https://my.kao-kirei.com/sp-contents/event/kao-ecolabo/2612/part2/" target="_blank" rel="noopener">
+        <span class="d">2026.12.15</span>
+        <p>花王の会員サイト「My Kao」に、和歌山工場の見学会の記事が載りました。案内しているのが、わたしです。<b>記事を見る（花王 My Kao）→</b></p>
+      </a>
+    </div>
   </div>
 </section>
 
-<!-- CH2 TOURS -->
+<!-- 02 PANDA -->
 <section class="chapter dark">
   <div class="wrap">
-    <div class="ch-head rv"><div class="ch-no">02</div><div><div class="lab">HOSPITALITY ／ 見学案内</div><h2>一人ひとりに合わせた、<br>オーダーメイドの見学案内。</h2></div></div>
-    <div class="narrow rv" style="margin:0">
-      <p>それから、製造の仕事のかたわら、何百回と見学案内をしてきました。上場企業の役員や経営者の方々、花王がスポンサーを務めるプロゴルファーの方、ニュースキャスターの方まで。</p>
-      <p style="margin-top:1.4em">毎回、来られる方のことを調べて、その人のための案内を考えます。どこで笑ってもらうか、どこで「へえ」と言ってもらうか。いまでは、見学があるたびに声をかけてもらえるようになりました。それがいちばんのやりがいです。</p>
-    </div>
-    <div class="guests">
-      <div class="guest rv"><div class="r">PRO GOLFER</div><div class="n">山下 美夢有さん</div><div class="d">花王がスポンサーを務めるプロゴルファー</div></div>
-      <div class="guest rv"><div class="r">NEWSCASTER</div><div class="n">小谷 真生子さん</div><div class="d">ニュースキャスター</div></div>
-      <div class="guest rv"><div class="r">EXECUTIVES</div><div class="n">上場企業の役員・経営者</div><div class="d">グリコさんをはじめ、さまざまな企業の方々</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- CH3 PANDA -->
-<section class="chapter">
-  <div class="wrap">
-    <div class="ch-head rv"><div class="ch-no">03</div><div><div class="lab">CHALLENGE ／ 挑戦</div><h2>動画編集ゼロから、<br>パンダのYouTubeへ。</h2></div></div>
+    <div class="ch-head rv"><div class="ch-no">02</div><h2>会いに来られない人へ、300回。</h2></div>
     <div class="two">
-      <div class="body rv">
-        <p>きっかけは、子どもの野球部の卒部式でした。保護者がスライドショーを作るのが恒例なのに、その年は作れる人がいなかった。動画編集の経験もないまま引き受けて、何日もかけて仕上げました。</p>
-        <p>会社の外でも、自分の力で何かできないか。コロナの少し前、パンダが大好きな妻とアドベンチャーワールドに通ううちに、「この姿を、会いに来られない人にも届けたら、喜んでもらえるんじゃないか」と思い、YouTube「和歌ぱんだ」を始めました。</p>
-        <p>収益化の条件は、登録者1,000人と、視聴時間4,000時間。1年間、届け続けて、ようやくたどり着きました。続けられたのは、動画を見て喜んでくれるパンダファンの方々のコメントがあったからです。</p>
-        <p>そして、コロナの最中に赤ちゃんパンダの楓浜（ふうひん）が生まれます。1本の動画が大きく広がり、テレビにも取り上げられ、登録者がぐんぐん増えていきました。数字よりも、たくさんの人に喜んでもらえたことが、何よりうれしかったのを覚えています。</p>
+      <div class="rv">
+        <p class="intro">さて、パンダの話です。</p>
+        <p>あの朝の気持ちを、会社の外でも試してみたい。サラリーマンの枠を飛び越えて、YouTubeに挑戦しようと決めました。</p>
+        <p>そのころ、パンダが大好きな妻と、アドベンチャーワールドに通っていました。</p>
+        <p>きょうのパンダの姿を、会いに来られない人にも届けたら、喜んでもらえるんじゃないか。そう思って、YouTube「和歌ぱんだ」を始めました。</p>
+        <p>動画づくりは、ほとんど初めてでした。</p>
+        <p>最初の1年は、とにかく通って、撮って、上げました。</p>
+        <p>コロナで出かけにくかったころ、赤ちゃんパンダの楓浜（ふうひん）が生まれました。</p>
+        <p>大好きな飼育員さんを見つけた、その2秒後の動画。それが1,300万回、見てもらえました。</p>
+        <p>でも、続けられた理由は、数字ではありません。動画を上げるたびに、こんなひとことが届いたからです。</p>
+        <div class="voice">
+          <p><span class="nw">「私は関東だから</span><span class="nw">見に行けないから嬉しい」</span></p>
+          <p>「見れてありがとう」</p>
+          <span>── 楓浜の動画に届いたコメントより</span>
+        </div>
+        <p>気がつけば、通った回数は300回をこえていました。</p>
+        <p>そして<span class="nw">2025年</span>、和歌山のパンダたちは中国へ帰りました。お別れのとき、わたしたち夫婦はテレビの取材を受けました。</p>
+        <p>会いに来られない人のために撮りためた映像は、いまは、和歌山ではもう会えないパンダたちの記録になりました。</p>
       </div>
       <div class="rv">
         <a class="buzz" href="https://www.youtube.com/watch?v=tLzMDrHT3fE" target="_blank" rel="noopener">
@@ -357,112 +308,117 @@ footer .sig{font-family:var(--serif);color:#eee5d6;font-size:18px;letter-spacing
   </div>
 </section>
 
-<!-- CH4 BALLOON -->
-<section class="chapter" style="background:var(--paper2)">
+<!-- 03 WIFE -->
+<section class="chapter tint">
   <div class="wrap">
-    <div class="ch-head rv"><div class="ch-no">04</div><div><div class="lab">FAMILY ／ 妻の夢</div><h2>パンダがくれたごほうびを、<br>妻の夢に。</h2></div></div>
+    <div class="ch-head rv"><div class="ch-no">03</div><h2>妻が「これだ」と言った日。</h2></div>
     <div class="two rev">
-      <div class="body rv">
-        <p>妻の洋美は、スーパーでパートをしていました。でも心の奥には、「自分が作ったもので、人に喜んでもらう仕事がしたい」という思いがありました。</p>
-        <p>ある日、娘の先輩の卒業式に贈る花束を探して、一軒のバルーンショップの扉を開けました。その瞬間、妻は「わたしのしたい仕事は、これだ」と思ったそうです。</p>
-        <p>ちょうど子どもの教育費がかかる時期で、ふつうならあきらめていたと思います。でも、パンダのYouTubeの収益がありました。それをそのまま、妻がバルーンを学ぶ学校の費用にあてました。</p>
-        <p>妻のしたい仕事も、わたしと同じ。自分が作ったもので、人に喜んでもらうこと。その夢を応援しようと決めて生まれたのが、バルーンショップ「フェアリーバルーン」です。いまでは口コミで、少しずつお客さまが広がっています。</p>
+      <div class="rv">
+        <p>妻の洋美は、スーパーで働いていました。</p>
+        <p>自分がすすめたかばんを、お客さまが選んでくれる。それは、うれしい。</p>
+        <p>でも、それは自分が作ったものじゃない。その物足りなさを、ずっと心の奥にしまっていたそうです。</p>
+        <p>ある日、娘の先輩の卒業式に贈る花束を探して、一軒のバルーンショップの扉を開けました。</p>
+        <p>その瞬間、妻は思ったそうです。「わたしのしたい仕事は、これだ」。</p>
+        <p>ふだんは自分から動くほうではない妻が、学校に通いたい、と言い出しました。</p>
+        <p>ふつうなら、あきらめてもらっていたと思います。</p>
+        <p>でもちょうど、パンダたちが、小さなごほうびを運んできてくれていました。それが、妻の学びの後押しになりました。</p>
+        <p>妻のしたい仕事も、わたしと同じでした。自分が作ったもので、人に喜んでもらうこと。</p>
+        <p>そうして生まれたのが、バルーンショップ「フェアリーバルーン」です。</p>
       </div>
       <div class="rv">
         <div class="duo">
-          <figure class="main"><img src="cocona.jpg" alt="成人式のバルーンブーケを持つ振袖のお客さま" width="900" height="1350"></figure>
-          <figure class="sub"><img src="making.jpg" alt="アトリエで文字を貼る妻の手元" width="700" height="700"><figcaption>MAKING</figcaption></figure>
-          <p class="duo-cap">成人式のバルーンブーケと、アトリエでの手しごと。<br>名前の文字も、ひとつずつ手で貼っています。</p>
+          <figure class="main"><img src="cocona.jpg" alt="成人式のバルーンブーケを持つ振袖の方" width="900" height="1350"></figure>
+          <figure class="sub"><img src="making.jpg" alt="アトリエで文字を貼る妻の手元" width="700" height="700"></figure>
+          <p class="duo-cap">成人式のバルーンブーケ。<br>名前の文字も、妻がひとつずつ手で貼っています。</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CH5 AI -->
+<!-- 04 AI -->
 <section class="chapter">
   <div class="wrap">
-    <div class="ch-head rv"><div class="ch-no">05</div><div><div class="lab">AI ／ 見せ方を磨く</div><h2>AIで、「いいもの」が<br>ちゃんと届くように。</h2></div></div>
-    <div class="narrow rv" style="margin:0">
-      <p>パンダの動画づくりで、AIを使った見せ方や編集、字幕づけができることを知りました。AIのコミュニティに入って、自分で学び続けています。</p>
-      <p style="margin-top:1.4em">学んだことは、本業の工場の仕事にも生きています。花王の製造の現場でも早くからAIを使った事例をつくり、毎月の社内の共有会（約100人が参加するオンラインの会）で紹介しています。いまでは毎月の定番になりました。</p>
-      <p style="margin-top:1.4em">フェアリーバルーンでは、わたしがマーケティングの担当です。ホームページづくり、来てくれた人の動きの分析、ギフトの見せ方、公式LINEとインスタの磨き込み。AIと相談しながら、お店の弱いところを一つずつ補っています。</p>
-    </div>
-    <div class="cases">
-      <div class="case rv"><div class="tag">CASE 01</div><h3>AIに聞かれて、<br>選ばれるお店に</h3><p>「ChatGPTで探す人が増えているのに、お店が出てこない」とAIに教えられ、AIに見つけてもらえるページを裏側で整えました。</p><div class="res">→ 「ChatGPTで見つけました」というご注文が、実際に届きました</div></div>
-      <div class="case rv"><div class="tag">CASE 02</div><h3>成人式ブーケを<br>「前撮り」にも</h3><p>年末から1月の駆け込みしかなかった注文を、「前撮りにも使える」と伝え方を変えました。</p><div class="res">→ 夏から注文が入り、忙しさが分散。初めてお断りするほどに</div></div>
-      <div class="case rv"><div class="tag">CASE 03</div><h3>Googleの検索AIにも<br>名前が出るお店に</h3><p>お店の情報やページを、AIが読み取りやすい形に整えてきました。</p><div class="res">→ 「開店祝い 和歌山市」で、Googleの検索AIがお店の名前を挙げて紹介するように</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- WORKS -->
-<section class="works">
-  <div class="wrap">
-    <div class="sec-title rv"><div class="en">Works</div><h2>実際につくったもの</h2></div>
-    <div class="work-grid">
-      <a class="work rv" href="https://wakapanda.com/" target="_blank" rel="noopener"><div class="img"><img src="mosaic.jpg" alt="和歌ぱんだ 名場面サイト" loading="lazy"></div><div class="t"><small>WEBSITE</small><h3>和歌ぱんだ 名場面サイト</h3><p>5年ぶんのパンダの名場面を、AIと一緒にまとめたサイト。</p><span class="go">wakapanda.com →</span></div></a>
-      <a class="work rv" href="https://www.youtube.com/channel/UCfALH0tKUgs-XsL-Xhwvj6A" target="_blank" rel="noopener"><div class="img"><img src="panda.jpg" alt="和歌ぱんだ YouTube" loading="lazy"></div><div class="t"><small>YOUTUBE</small><h3>和歌ぱんだ</h3><p>パンダの姿を届けて、登録者6.4万人の方に見てもらっているチャンネル。</p><span class="go">チャンネルを見る →</span></div></a>
-      <a class="work rv" href="https://fairyballoon.com/" target="_blank" rel="noopener"><div class="img"><img src="arch.jpg" alt="フェアリーバルーンの装飾" loading="lazy"></div><div class="t"><small>WEBSITE</small><h3>フェアリーバルーン</h3><p>妻のバルーンショップのホームページ。集客はわたしの担当です。</p><span class="go">fairyballoon.com →</span></div></a>
-      <a class="work rv" href="https://www.instagram.com/fairy_ballooon/" target="_blank" rel="noopener"><div class="img"><img src="oshi.jpg" alt="フェアリーバルーンの推し活バルーン" loading="lazy"></div><div class="t"><small>INSTAGRAM</small><h3>@fairy_ballooon</h3><p>作品とお届けの様子を発信しています。</p><span class="go">インスタを見る →</span></div></a>
-      <a class="work rv" href="https://fairyballoon.com/seijin/" target="_blank" rel="noopener"><div class="img"><img src="cocona.jpg" alt="成人式バルーンブーケのページ" loading="lazy" style="object-position:center 35%"></div><div class="t"><small>LANDING PAGE</small><h3>成人式バルーンブーケ</h3><p>「前撮りにも」を伝えて、夏から注文が入るようになったページ。</p><span class="go">ページを見る →</span></div></a>
-      <a class="work rv" href="#michiterasu"><div class="img" style="display:grid;place-items:center;background:linear-gradient(135deg,#2a251e,#16130f)"><span style="font-family:var(--serif);font-size:28px;color:#f3ece0;letter-spacing:.2em">みちてらす</span></div><div class="t"><small>MOVIE</small><h3>「みちてらす」の歌</h3><p>結びの会に寄せてつくった、30秒のムービー。</p><span class="go">下で見る ↓</span></div></a>
+    <div class="ch-head rv"><div class="ch-no">04</div><h2>妻がつくる。わたしが、届ける。</h2></div>
+    <div class="narrow rv" style="margin-left:0">
+      <p>お店のページ、写真の見せ方、公式LINE。妻の作品を、まだ知らない人に届けるのが、わたしの役目になりました。</p>
+      <p>そのときの相談相手が、AIです。パンダの動画の字幕や編集を手伝ってもらったのがきっかけで、いまも学びの場で、教わる側にいます。</p>
+      <p>あるとき、お店の弱いところをAIに相談しました。AIで探す人が増えているのに、このお店はAIに聞いても出てこない。そう教えられました。</p>
+      <p>それならと、AIに見つけてもらえるページを、裏側でこつこつ整えました。</p>
+      <div class="punch">
+        <p>しばらくして、ご注文が届きました。</p>
+        <p class="big">「ChatGPTで見つけました」<span class="to">と。</span></p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- LP WORKS -->
-<section class="lpworks">
-  <div class="wrap">
-    <div class="sec-title rv"><div class="en">Landing Pages</div><h2>つくった、お店のページ</h2><p class="lpw-lead">屋号「cocolinks」で、和歌山の小さなお店のページをつくっています。<br>お店の思いが伝わって、見た人が「行ってみたい」と思える1枚に。</p></div>
-    <div class="phones">
-      <a class="ph rv" href="https://howellwakayama.com" target="_blank" rel="noopener"><div class="scr"><img src="lp-howell.jpg" alt="HOWELLのページ" loading="lazy" width="520" height="907"></div><small>映像クリエイター</small><h3>HOWELL</h3><p>制作の流れから相談まで、迷わず進めるページ。</p></a>
-      <a class="ph rv" href="https://remindstyle.com" target="_blank" rel="noopener"><div class="scr"><img src="lp-remind.jpg" alt="Remindのページ" loading="lazy" width="520" height="907"></div><small>セレクトショップ</small><h3>Remind</h3><p>和歌山駅近くのお店の、世界観を伝える紹介ページ。</p></a>
-      <a class="ph rv" href="https://cocolinks.com/rila-roo/" target="_blank" rel="noopener nofollow"><div class="scr"><img src="lp-rila.jpg" alt="RILA.Rooのページ" loading="lazy" width="520" height="907"></div><small>おうちエステサロン</small><h3>RILA.Roo</h3><p>ご紹介で来た方が、安心して予約できるページ。</p></a>
-      <a class="ph rv" href="https://fairyballoon.com/seijin/" target="_blank" rel="noopener"><div class="scr"><img src="lp-seijin.jpg" alt="成人式バルーンブーケのページ" loading="lazy" width="520" height="907"></div><small>バルーンショップ</small><h3>成人式ブーケ</h3><p>「前撮りにも」で、夏から注文が入るように。</p></a>
-    </div>
-    <p class="lpw-more rv"><a href="https://cocolinks.com/" target="_blank" rel="noopener">cocolinks について →</a></p>
-  </div>
-</section>
-
-<!-- MICHITERASU -->
+<!-- SONG -->
 <section class="michi" id="michiterasu">
   <div class="wrap inner rv">
-    <div class="sec-title" style="margin-bottom:0"><div class="en">For Michiterasu</div></div>
+    <p class="dear">まさみさんへ</p>
     <h2>「結びの会」に寄せて、<br>歌をつくりました。</h2>
-    <p>ミチテラス・プロジェクトの「結びの会」。<br>女性が学び合い、子どもたちの未来へつないでいく。<br>そのすてきな取り組みに、勝手ながら歌を贈らせてください。<br><small style="color:#8d8372">（曲と絵はAIでつくりました）</small></p>
-    <!-- ▼えいじさんがYouTubeに限定公開したら、data-yt に動画のID(watch?v= のあとの11文字)を入れる -->
-    <div class="video" data-yt="xONRau_KrPc"><div class="wait">ムービーは、まもなくここに入ります</div></div>
+    <p>学びたい、と言い出した人のそばで、裏方をする。<br>妻のときに、それがどんなにうれしい役か知りました。<br>「結びの会」のことを聞いたとき、まっ先にそのことを思い出しました。</p>
+    <p>女性が学び合い、その学びが、子どもたちの未来にもつながっていく。<br>そんなところがすてきだなと思って、<span class="nw">短い歌を</span>つくってみました。<br>30秒だけ、聴いてもらえたらうれしいです。<small>（曲と絵は、AIと一緒につくりました）</small></p>
+    <div class="video" data-yt="xONRau_KrPc"><div class="wait">ムービーを読み込んでいます</div></div>
   </div>
 </section>
 
-<!-- TOGETHER -->
-<section class="together">
+<!-- CLOSING -->
+<section class="closing">
+  <div class="wrap narrow rv">
+    <h2>わたしは、裏方が好きです。</h2>
+    <p>工場見学では、来てくれた人。パンダの動画では、見てくれる人。お店では、妻。主役は、わたしではありませんでした。</p>
+    <p class="value">人に喜んでもらえること。<br>それが仕事になったら、<span class="nw">なおうれしい。</span></p>
+    <p>振り返ると、ずっと同じことをしてきました。</p>
+    <div class="offer">
+      <p>もしよければ、次の「結びの会」を、はじめての方に届ける<span class="nw">短い動画を1本。</span>贈らせてください。</p>
+      <p>ほかにも手が回らないところがあれば、いつでも声をかけてください。</p>
+    </div>
+    <div class="last">
+      <p>また、お話の続きを聞かせてください。</p>
+      <p>次は、アーモンドグリコを持っていきます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- STASH -->
+<section class="stash">
   <div class="wrap">
-    <div class="sec-title rv"><div class="en">Together</div><h2>ご一緒できたら、うれしいこと</h2><p style="margin-top:14px;color:#5a5246">主役は、会を育てる方たち。わたしは裏方として、手が回らないところを支えたいと思っています。</p></div>
-    <div class="tg-grid">
-      <div class="tg rv"><div class="ic">1</div><div><h3>「結びの会」の告知動画・リール</h3><p>まずは次回の告知を1本、贈らせてください。「行ってみたい」と思える見せ方を一緒に考えます。</p></div></div>
-      <div class="tg rv"><div class="ic">2</div><div><h3>案内・申込みの1枚ページ</h3><p>このページのような1枚を。スマホで見て、そのまま申し込める形にします。</p></div></div>
-      <div class="tg rv"><div class="ic">3</div><div><h3>会場をはなやかにするバルーン</h3><p>妻のフェアリーバルーンが、写真に残したくなる空間をつくります。</p></div></div>
-      <div class="tg rv"><div class="ic">4</div><div><h3>伝える場の、裏方のお手伝い</h3><p>講座やセッションで使う資料・動画・ページづくりを、裏方として支えます。</p></div></div>
+    <div class="sec-title rv"><h2>ここから下は、つくったものの置き場です。</h2><p>お時間のあるときに。</p></div>
+    <div class="work-grid">
+      <a class="work rv" href="https://wakapanda.com/" target="_blank" rel="noopener"><div class="img"><img src="mosaic.jpg" alt="和歌ぱんだ 名場面サイト" loading="lazy"></div><div class="t"><small>サイト</small><h3>和歌ぱんだ 名場面サイト</h3><p>5年ぶんの名場面を、AIと一緒にまとめました。</p><span class="go">wakapanda.com →</span></div></a>
+      <a class="work rv" href="https://www.youtube.com/channel/UCfALH0tKUgs-XsL-Xhwvj6A" target="_blank" rel="noopener"><div class="img"><img src="panda.jpg" alt="和歌ぱんだ YouTube" loading="lazy"></div><div class="t"><small>YouTube</small><h3>和歌ぱんだ</h3><p>チャンネル登録者6.4万人。</p><span class="go">チャンネルを見る →</span></div></a>
+      <a class="work rv" href="https://fairyballoon.com/" target="_blank" rel="noopener"><div class="img"><img src="arch.jpg" alt="フェアリーバルーンの装飾" loading="lazy"></div><div class="t"><small>妻のお店</small><h3>フェアリーバルーン</h3><p>妻のお店のホームページ。</p><span class="go">fairyballoon.com →</span></div></a>
+      <a class="work rv" href="https://fairyballoon.com/seijin/" target="_blank" rel="noopener"><div class="img top"><img src="lp-seijin.jpg" alt="成人式バルーンブーケのページ" loading="lazy"></div><div class="t"><small>お店のページ</small><h3>成人式バルーンブーケ</h3><p>「前撮りにも」と伝えたら、夏から注文が入るように。初めてお断りするほどに。</p><span class="go">ページを見る →</span></div></a>
+      <a class="work rv" href="https://howellwakayama.com" target="_blank" rel="noopener"><div class="img top"><img src="lp-howell.jpg" alt="HOWELLのページ" loading="lazy"></div><div class="t"><small>映像クリエイター</small><h3>HOWELL</h3><p>cocolinksでつくった、お店のページ。</p><span class="go">ページを見る →</span></div></a>
+      <a class="work rv" href="https://remindstyle.com" target="_blank" rel="noopener"><div class="img top"><img src="lp-remind.jpg" alt="Remindのページ" loading="lazy"></div><div class="t"><small>セレクトショップ</small><h3>Remind</h3><p>cocolinksでつくった、お店のページ。</p><span class="go">ページを見る →</span></div></a>
     </div>
-    <div class="closing rv">
-      <p class="big">まずは、お茶でもしながら。<br>やってみたいことを、聞かせてください。</p>
-      <p style="margin-top:24px;color:#5a5246">このページの感想や、やってみたいことを、<br>LINEでひとこと返してもらえたらうれしいです。</p>
+    <p class="more rv"><a href="https://www.instagram.com/fairy_ballooon/" target="_blank" rel="noopener">フェアリーバルーンのインスタ →</a><a href="https://cocolinks.com/" target="_blank" rel="noopener">cocolinks について →</a></p>
+  </div>
+</section>
+
+<!-- SIGNATURE -->
+<section class="sign">
+  <div class="wrap">
+    <div class="sign-grid">
+      <figure class="rv"><img src="fufu.jpg" alt="妻の洋美と" width="1000" height="840" loading="lazy"><figcaption>妻の洋美と。</figcaption></figure>
+      <div class="rv">
+        <div class="nm">垣口 英治<small>かきぐち えいじ／和歌山</small></div>
+        <p class="what">花王で洗剤をつくりながら、パンダの動画と、妻のバルーンショップの裏方をしています。</p>
+        <p class="fine">工場でも、AIの使い方を毎月みんなに紹介しています。<br>和歌山市生まれ。砂山小学校、西和中学校、和歌山工業高校 機械科。</p>
+      </div>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="sig">垣口 英治</div>
-  和歌山
-</footer>
+<footer>© 垣口 英治</footer>
 
 <script>
 // ふわっと出す
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-// みちてらす: IDが入っていれば動画を埋め込む
+// みちてらす: 動画を埋め込む
 const v=document.querySelector('.video'); const id=(v.dataset.yt||'').trim();
 if(/^[\w-]{11}$/.test(id)){v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'" title="みちてらす" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>';}
 </script>
