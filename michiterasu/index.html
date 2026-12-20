@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ミチテラス｜オリジナルテーマ曲</title>
+<meta name="description" content="ひとりの光が、誰かの星に。「ミチテラス」の5つの曲を、聴いて、ダウンロードできます。">
+<meta property="og:title" content="ミチテラス｜オリジナルテーマ曲">
+<meta property="og:description" content="ひとりの光が、誰かの星に。5つの曲を、聴いて、ダウンロードできます。">
+<meta property="og:image" content="https://cocolinks.com/michiterasu/og.jpg">
+<meta property="og:url" content="https://cocolinks.com/michiterasu/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 色は水彩の絵から: 紙・藍の髪・星の金・服の桃と若草 */
+:root{
+  --paper:#f6ede1; --ink:#363c5e; --sub:#5c6079; --star:#e8a92e; --star-off:#d9c7a6;
+  --peach:#e9a58d; --moss:#9aa562; --sky:#8189ab;
+  --disp:"Kaisei Decol","Hiragino Mincho ProN",serif;
+  --body:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:500;font-size:18px;line-height:1.95;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+p,h1,h2,h3{word-break:auto-phrase;text-wrap:pretty}
+img{display:block;width:100%;height:auto}
+a,button{color:inherit;font:inherit}
+.nw{white-space:nowrap}
+.wrap{width:min(1040px,100% - 48px);margin-inline:auto}
+h2{font-family:var(--disp);font-weight:700;font-size:clamp(27px,3.6vw,38px);line-height:1.5;letter-spacing:.04em}
+.pic{-webkit-mask-image:radial-gradient(closest-side,#000 80%,transparent);mask-image:radial-gradient(closest-side,#000 80%,transparent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:8px}
+
+/* 表紙 */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:24px;padding:56px 0 40px;min-height:min(760px,92vh)}
+.hero .kind{font-size:18px;color:var(--sub);letter-spacing:.08em}
+.hero h1{font-family:var(--disp);font-weight:700;font-size:clamp(52px,10.2vw,112px);line-height:1.2;letter-spacing:.02em;white-space:nowrap;margin:6px 0 20px -.04em}
+.hero .say{font-family:var(--disp);font-size:clamp(21px,2.5vw,28px);line-height:1.8}
+.hero .go{display:inline-flex;align-items:center;gap:14px;margin-top:32px;min-height:60px;padding:10px 30px 10px 12px;border:0;border-radius:40px;background:var(--ink);color:#fff;font-weight:700;cursor:pointer}
+.hero .go .ic{width:40px;height:40px;border-radius:50%;background:var(--star);display:grid;place-items:center}
+.hero .go svg{width:18px;height:18px;fill:var(--ink)}
+.hero .all{display:block;width:fit-content;margin-top:18px;padding:6px 0;text-underline-offset:6px}
+
+/* 思い */
+.story{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start;padding:40px 0 104px}
+.story p+p{margin-top:1.1em}
+
+/* 曲 */
+.songs{padding:8px 0 80px}
+.songs .how{margin-top:10px;color:var(--sub)}
+.songs ol{list-style:none;margin-top:28px}
+.song{display:grid;grid-template-columns:72px 1fr auto;column-gap:26px;align-items:center;padding:34px 0}
+.song+.song{border-top:2px dotted var(--star-off)}
+.play{width:72px;height:72px;border-radius:50%;border:0;background:var(--c);cursor:pointer;display:grid;place-items:center;align-self:start}
+.play svg{width:28px;height:28px;fill:var(--ink)}
+.play .ps,.on .play .pl,.go .ps,.go.on .pl{display:none}
+.on .play .ps,.go.on .ps{display:block}
+.song h3{font-family:var(--disp);font-weight:700;font-size:26px;line-height:1.45}
+.song .when{display:inline-block;margin-top:8px;font-size:16px;line-height:1.6;color:var(--sub)}
+.dl{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:10px 24px;border:2px solid var(--ink);border-radius:30px;background:#fffaf2;font-weight:700;font-size:17px;line-height:1.4;text-decoration:none;white-space:nowrap}
+.dl svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+/* 星の道: 曲が進むと、道に灯りがともる */
+.road{grid-column:2/4;position:relative;margin-top:14px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.road .line{position:relative;height:48px;border-radius:8px}
+.road svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.road path{fill:none;stroke-width:6;stroke-linecap:round;stroke-dasharray:.1 14;vector-effect:non-scaling-stroke}
+.road .off{stroke:var(--star-off)} .road .lit{stroke:var(--star)}
+.road .star{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;fill:var(--star);pointer-events:none;left:0;top:50%;transition:filter .3s;stroke:var(--paper);stroke-width:1.5;overflow:visible}
+.on .road .star{filter:drop-shadow(0 0 9px #f3bd46)}
+.road input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0;touch-action:pan-y}
+.road .line:focus-within:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.road .time{font-size:16px;color:var(--sub);font-variant-numeric:tabular-nums;min-width:6.2em;text-align:right}
+.song .err{grid-column:2/4;font-size:16px;margin-top:8px}
+.dl:hover{background:var(--ink);color:#fff}
+.tips{margin-top:20px;padding:26px 30px;background:#fffaf2;border-radius:16px;font-size:17px}
+.tips b{font-weight:700}
+
+/* 歌詞 */
+.lyrics{padding:56px 0 64px}
+.verse{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;margin-top:52px}
+.verse.l{grid-template-columns:.75fr 1.25fr}
+.verse.l .pic{order:-1}
+.verse p{font-family:var(--disp);font-size:clamp(23px,3vw,32px);line-height:2.15;word-break:keep-all;text-wrap:wrap}
+.verse p span{display:block}
+.last{font-family:var(--disp);font-weight:700;font-size:clamp(34px,5vw,52px);text-align:center;margin-top:56px}
+
+/* 使い方 */
+.use{padding:88px 0 72px;max-width:720px}
+.use p{margin-top:1.1em}
+footer{padding:28px 0 56px;font-size:16px;color:var(--sub)}
+
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;padding:34px 0 16px;gap:0;min-height:0}
+  .hero h1{font-size:17.2vw}
+  .hero .pic{width:68%;margin:4px auto 0}
+  .story{grid-template-columns:1fr;gap:20px;padding:40px 0 64px}
+  .song{grid-template-columns:64px 1fr;column-gap:18px;padding:30px 0}
+  .play{width:64px;height:64px}
+  .song h3{font-size:24px}
+  .road,.song .err{grid-column:1/-1}
+  .dl{grid-column:1/-1;order:5;margin-top:14px;min-height:58px}
+  .lyrics{padding:32px 0 48px}
+  .verse,.verse.l{grid-template-columns:1fr;gap:8px;margin-top:36px}
+  .verse.l .pic{order:2}
+  .verse .pic{width:74%;margin:auto}
+  .verse p{font-size:min(5.15vw,27px)}
+  .use{padding:64px 0 48px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main>
+<section class="wrap hero">
+  <div>
+    <p class="kind">オリジナルテーマ曲</p>
+    <h1>ミチテラス</h1>
+    <p class="say"><span class="nw">ひとりの光が、</span><span class="nw">誰かの星に。</span></p>
+    <button class="go" type="button" id="go"><span class="ic"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg><svg class="ps" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></span><span id="goText">この歌を聴く</span></button>
+    <a class="all" href="#songs">5つの曲の一覧へ</a>
+  </div>
+  <img class="pic" src="terasu.jpg" width="780" height="1005" alt="星のランタンをかかげて、道を照らす女性の絵">
+</section>
+
+<section class="wrap story">
+  <h2>道を照らす、<br>だから<span class="nw">「ミチテラス」。</span></h2>
+  <div>
+    <p>星よみMomのまさみさんが開いている、女性の学び合いの場「結びの会」。そこに寄せて、贈った歌です。</p>
+    <p>今のわたしの光が、明日を照らす。その光が、誰かの星になって、子どもたちの未来へつながっていく。そんな願いをこめました。</p>
+  </div>
+</section>
+
+<section class="songs" id="songs"><div class="wrap">
+  <h2>5つのミチテラス</h2>
+  <p class="how">丸いボタンで、その場で聴けます。</p>
+  <ol id="list"></ol>
+  <div class="tips"><b>うまく保存できないとき</b><br>LINEの中で開いていると、保存できないことがあります。SafariやChromeでこのページを開いて、もう一度押してください。iPhoneでは、保存した曲は「ファイル」アプリの「ダウンロード」に入ります。</div>
+</div></section>
+
+<section class="lyrics"><div class="wrap">
+  <h2>歌詞</h2>
+  <div class="verse">
+    <p><span>ほしの ちずを ひろげたら</span><span>あのころの ゆめが ひかってる</span><span>ひとりじゃ ないよ となりの えがお</span></p>
+    <img class="pic" src="hoshi.jpg" width="936" height="1125" loading="lazy" alt="両手から星が空へのぼっていく絵">
+  </div>
+  <div class="verse l">
+    <p><span>むすんで つないで ひかりの みち</span><span>いまの わたしが あしたを てらす</span><span>ひとりの ひかりが だれかの ほしに</span></p>
+    <img class="pic" src="musunde.jpg" width="1000" height="1000" loading="lazy" alt="手をつないで、光の道を見つめる3人の女性の絵">
+  </div>
+  <div class="verse">
+    <p><span>こどもたちの みらいへ</span><span>みちてらす</span></p>
+    <img class="pic" src="mirai.jpg" width="900" height="1065" loading="lazy" alt="手をつないで、星の道を歩いていく2人の子どもの絵">
+  </div>
+  <p class="last">みちてらす</p>
+</div></section>
+
+<section class="wrap"><div class="use">
+  <h2>曲の使い方</h2>
+  <p>会やイベント、ご自身の発信に、自由にお使いください。曲の販売だけは、ご遠慮ください。</p>
+  <p>ほかの方に渡すときは、曲のかわりに、このページを教えてあげてください。</p>
+  <p>歌と絵は、AIを使ってつくりました。</p>
+</div></section>
+</main>
+<footer class="wrap">制作　垣口 英治（cocolinks）</footer>
+
+<script>
+const SONGS=[
+ {t:'オリジナル',f:'original.mp3',s:58,c:'#f0c25e',w:'ギターとピアノの、はじまりの一曲',id:'12frwijtku2sqzR1QMtVk3HoaJpgx5uj4'},
+ {t:'ピアノ弾き語り',f:'piano.mp3',s:70,c:'#eeb5a0',w:'会のはじまりや、自己紹介の動画に',id:'1kdWQ9geiLTc8R6vFwD9U90Z-W1Bws8_p'},
+ {t:'合唱',f:'chorus.mp3',s:56,c:'#b7c084',w:'会のしめくくりに、みんなで',id:'1D2Tuejz2QqfWwlJbDmMAFyNaURCmTCro'},
+ {t:'オルゴール',f:'musicbox.mp3',s:105,c:'#b1b7d1',w:'受付や休憩の時間に<span class="nw">（歌なし）</span>',id:'1d7g-7eR_C8NK6F0Idkl9he6rHVT5u9Vf'},
+ {t:'ピアノBGM',f:'bgm.mp3',s:175,c:'#e3cfae',w:'講演やお話の後ろに<span class="nw">（歌なし）</span>',id:'1UbfUazUW04Uv1_jWp1kxynxyXimG0HJW'}];
+const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const Y=x=>24+13*Math.sin(x*Math.PI*5)*(1-.35*x);            // 道の曲がり
+const D='M'+Array.from({length:121},(_,i)=>(i/120*1000).toFixed(1)+' '+Y(i/120).toFixed(2)).join('L');
+const list=document.getElementById('list'),go=document.getElementById('go'),goText=document.getElementById('goText');
+let now=null;
+SONGS.forEach((o,i)=>{
+  const li=document.createElement('li');li.className='song';li.style.setProperty('--c',o.c);
+  li.innerHTML=`<button class="play" type="button" aria-label="${o.t}を聴く"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg><svg class="ps" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg></button>
+  <div><h3>${o.t}</h3><span class="when">${o.w}</span></div>
+  <a class="dl" href="https://drive.google.com/uc?export=download&id=${o.id}" rel="noopener" aria-label="${o.t}をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5L12 16l5.500-5.500M4 21h16"/></svg>これをダウンロード</a>
+  <div class="road"><div class="line"><svg viewBox="0 0 1000 48" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="c${i}"><rect x="-10" y="-10" width="10" height="70"/></clipPath></defs><path class="off" d="${D}"/><path class="lit" d="${D}" clip-path="url(#c${i})"/></svg><svg class="star" viewBox="0 0 24 24" style="inset:auto;width:30px;height:30px" aria-hidden="true"><path style="stroke-dasharray:none;stroke-width:1.5;fill:var(--star);stroke:var(--paper)" d="M12 1.500l3.200 6.900 7.500.9-5.500 5.200 1.400 7.500L12 18.300 5.400 22l1.400-7.500L1.300 9.300l7.500-.9z"/></svg><input type="range" min="0" max="${o.s}" step="1" value="0" aria-label="${o.t}の再生位置"></div><span class="time">0:00 / ${mmss(o.s)}</span></div>`;
+  list.append(li);
+  const a=new Audio();a.preload='none';a.src=o.f;o.a=a;o.li=li;
+  const rect=li.querySelector('clipPath rect'),star=li.querySelector('.star'),rg=li.querySelector('input'),tm=li.querySelector('.time'),bt=li.querySelector('.play');
+  const len=()=>isFinite(a.duration)&&a.duration?a.duration:o.s;
+  let want=null;
+  const draw=()=>{const t=want??a.currentTime,p=Math.min(1,t/len());rect.setAttribute('width',10+p*1000);star.style.left=p*100+'%';star.style.top=Y(p)+'px';rg.value=t;rg.setAttribute('aria-valuetext',mmss(t));tm.textContent=mmss(t)+' / '+mmss(o.s)};
+  const state=()=>{const on=!a.paused;li.classList.toggle('on',on);bt.setAttribute('aria-label',o.t+(on?'を止める':'を聴く'));if(!i){go.classList.toggle('on',on);goText.textContent=on?'止める':'この歌を聴く'}};
+  const loop=()=>{draw();if(!a.paused)requestAnimationFrame(loop)};
+  o.toggle=()=>{if(!a.paused){a.pause();return}
+    if(now&&now!==a)now.pause();now=a;li.querySelector('.err')?.remove();if(a.error)a.load();
+    a.play().catch(e=>{if(e.name==='AbortError')return;a.pause();state();if(!li.querySelector('.err')){const p=document.createElement('p');p.className='err';p.setAttribute('role','alert');p.textContent='いまは再生できません。電波のよいところで、もう一度押してください。';li.append(p)}})};
+  a.onplay=()=>{state();loop()};a.onpause=()=>{state();draw()};a.ontimeupdate=draw;a.onended=()=>{a.currentTime=0;state();draw()};
+  a.onloadedmetadata=()=>{if(want!==null){a.currentTime=want;want=null}draw()};
+  rg.oninput=()=>{const v=+rg.value;if(a.readyState)a.currentTime=v;else{want=v;a.preload='metadata';a.load()}draw()};
+  bt.onclick=o.toggle;draw();
+});
+go.onclick=()=>SONGS[0].toggle();
+</script>
+</body>
+</html>
